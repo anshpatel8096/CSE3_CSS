@@ -26,7 +26,58 @@
     margin:20px;
 }
 .div1{
-    padding: 5px;
+    box-sizing:border-box;
+    padding: 20px;
     border:4px solid black;
     color:brown;
 }
+.box2{
+    box-sizing:border-box;
+    padding: 20px;
+    border:4px solid black;
+    background-color:blue;
+   }
+   .innerbox{
+    box-sizing:border-box;
+    padding: 20px;
+    color:blueviolet;
+    background-color:yellow;
+   }
+
+   .innerbox2{
+    box-sizing:border-box;
+    padding: 20px;
+    color:blueviolet;
+    background-color:yellow;
+   }
+.box3{
+    box-sizing:border-box;
+    padding: 20px;
+    border:4px solid black;
+    height:400px;width:600px;
+    margin: 10px;
+   }
+   .inner{
+     display: inline-block;
+   }
+   
+   #book{
+      padding: 5px;
+      background-color:beige;
+      height:200px;width:150px;
+      margin: 10px;
+   }
+
+   #headphone{
+   padding: 5px;
+   background-color:rgb(245, 175, 71);
+   height:200px;width:150px;
+   margin: 10px;
+   }
+
+   #watch{
+   padding: 5px;
+   background-color:rgb(165, 203, 216);
+   height:200px;width:150px;
+   margin: 10px;
+   }
